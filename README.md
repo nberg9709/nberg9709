@@ -1,8 +1,40 @@
-## Hi there 👋
+## A Little Bit About Me 👋
 
-**nberg9709/nberg9709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <details>
+    <summary>🌱 I’m currently learning 🌱</summary>
+    - The Foundations of Coding and IT<br>
+    - CompSIA A+<br>
+    - CompSIA Security+<br>
+    </summary>
+  </details>  
+  <details>
+    <summary>🤔 I’m looking for help with 🤔</summary>
+    - Learning to code<br>
+    - Career Advancement<br>
+    - Career Advice<br>
+    - Fatherly Advice<br>
+  </details>
+  <details>
+    <summary>💬 Ask me about 💬</summary>
+    <div>
+    <details>
+      <summary>My Daughter!</summary>
+    - She's Turning 1 on 9/9!<br>
+    - She LOVES Raspberries<br>
+    - She HATES meat purees (who doesn't?)<br>
+    </details>
+    <details>
+      <summary>Favorites to cook</summary>
+    - Cajun Pasta<br>
+    - Mushroom Gnocci<br>
+    - Shrimp Pho<br>
+    </details>
+    <details>
+      <summary>Past Jobs</summary>
+      - Sales @ Charter Communications<br>
+      - Local Food Truck Operator<br>
+      - General Manager @ Pizza Hut<br>
+      - Assistant Manager @ Panera <br>   
+    </details>
+  </details>
 
-- 🌱 I’m currently learning the foundations of coding and IT 
-- 🤔 I’m looking for help with any career advice
-- 💬 Ask me about my daughter!
-- 😄 Pronouns: He/Him
