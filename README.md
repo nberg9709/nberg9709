@@ -17,7 +17,7 @@
   </details>
   <details>
     <summary>💬 Ask me about 💬</summary>
-    <!---Figure out why they indention is not working-->
+    <a style="margin-left:20px;"><!---Figure out why the indentation is not working-->
      <details>
         <summary>My Daughter!</summary>
         - She's Turning 1 on 9/9!<br>
@@ -36,6 +36,7 @@
       - Local Food Truck Operator<br>
       - General Manager @ Pizza Hut<br>
       - Assistant Manager @ Panera <br>   
+     </a>
      </details>
   </details>
 
